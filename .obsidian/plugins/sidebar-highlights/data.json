@@ -1891,11 +1891,1410 @@
         "isNativeComment": false,
         "type": "highlight"
       }
+    ],
+    "星命集/星命入首要诀《星命说证》.md": [
+      {
+        "id": "qq02igo9m",
+        "text": "财、官、印绶",
+        "tags": [],
+        "line": 0,
+        "startOffset": 31,
+        "endOffset": 41,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "财代表财物，官代表贵气约束，印绶代表庇护、学识。"
+        ],
+        "createdAt": 1791082071281,
+        "isNativeComment": false,
+        "color": "#4ecdc4",
+        "type": "highlight"
+      },
+      {
+        "id": "3psxi3c6g",
+        "text": "俱以度主为重，宫主次之",
+        "tags": [],
+        "line": 4,
+        "startOffset": 331,
+        "endOffset": 346,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "> 古果老古法的逻辑：县官直接治理百姓，吉凶感应最贴近本人，所以重度主。"
+        ],
+        "createdAt": 1791082161712,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "0g2b4gyr4",
+        "text": "假命以度主，则财、兄、宅、男等，亦要取络太阳之度，方是财、兄、宅、男等也",
+        "tags": [],
+        "line": 5,
+        "startOffset": 435,
+        "endOffset": 475,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "十二宫度主，与太阳同络。"
+        ],
+        "createdAt": 1790994811576,
+        "isNativeComment": false,
+        "color": "#4ecdc4",
+        "type": "highlight"
+      },
+      {
+        "id": "z42m5qzr9",
+        "text": "八字为体，五星为用",
+        "tags": [],
+        "line": 8,
+        "startOffset": 722,
+        "endOffset": 735,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "星平合参"
+        ],
+        "createdAt": 1790995379748,
+        "isNativeComment": false,
+        "color": "#4ecdc4",
+        "type": "highlight"
+      },
+      {
+        "id": "6i5tmixdg",
+        "text": "运为体，限为用",
+        "tags": [],
+        "line": 8,
+        "startOffset": 740,
+        "endOffset": 751,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "- 运：子平的**大运**，管十年大势，是阶段本体；"
+        ],
+        "createdAt": 1790995442255,
+        "isNativeComment": false,
+        "color": "#4ecdc4",
+        "type": "highlight"
+      },
+      {
+        "id": "z0rj3ctpl",
+        "text": "抑得抑之运，要扶得扶之运，是运佳也",
+        "tags": [],
+        "line": 11,
+        "startOffset": 1003,
+        "endOffset": 1024,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "凶神得到克制，喜神得到帮扶，方为美。"
+        ],
+        "createdAt": 1791082404132,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "se53muk3r",
+        "text": "刃限",
+        "tags": [],
+        "line": 11,
+        "startOffset": 1034,
+        "endOffset": 1040,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "如羊刃在金，金限则为刃限。"
+        ],
+        "createdAt": 1791082502056,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "snz47ozye",
+        "text": "虚花",
+        "tags": [],
+        "line": 22,
+        "startOffset": 1715,
+        "endOffset": 1721,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "华而不实，看似有子，实际难养、流产、夭折，或子女缘薄，仅有虚名，难享子息之实。"
+        ],
+        "createdAt": 1791083591318,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "v52h9ms6g",
+        "text": "陷乡",
+        "tags": [],
+        "line": 23,
+        "startOffset": 1764,
+        "endOffset": 1770,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "七政星曜落于庙旺的对立面，星到此处失势、力量衰弱，无力自保。"
+        ],
+        "createdAt": 1791083780090,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "m18u1w7io",
+        "text": "孛守男宫，不论",
+        "tags": [],
+        "line": 25,
+        "startOffset": 1845,
+        "endOffset": 1856,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "月孛，四余之一，水之余气，古称妖星、彗星。月孛入男女宫，为本宫先天的不利格局，**不看化曜吉凶，宫位坐孛本身就是病根**。"
+        ],
+        "createdAt": 1791083981828,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "qmeftmtl8",
+        "text": "每易就手",
+        "tags": [],
+        "line": 29,
+        "startOffset": 2080,
+        "endOffset": 2088,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "像这类行限走到对应人事本宫垣的情况，所求之事往往容易得手、如愿。"
+        ],
+        "createdAt": 1790998285092,
+        "isNativeComment": false,
+        "color": "#4ecdc4",
+        "type": "highlight"
+      },
+      {
+        "id": "ykrdullls",
+        "text": "命主化财官印，其人多纯粹",
+        "tags": [],
+        "line": 53,
+        "startOffset": 3192,
+        "endOffset": 3208,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "星曜化气，命主化财、化官、化印。财主财富，官主功名贵气，印主贵、学识、涵养，三者皆为善化，所以说心性纯粹。"
+        ],
+        "createdAt": 1791084552287,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "glvqhqnqy",
+        "text": "官文夹命",
+        "tags": [],
+        "line": 54,
+        "startOffset": 3250,
+        "endOffset": 3258,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "官星主实职，文星主才学，二者相配是实打实的功名；魁星主名气、榜首，虚名成分更多，格局多带刚硬。"
+        ],
+        "createdAt": 1791084594059,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "pcae7byuq",
+        "text": "伤官",
+        "tags": [],
+        "line": 56,
+        "startOffset": 3340,
+        "endOffset": 3346,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "伤官主才华、巧思、辩才，同时天生克制天官（正官），不服管束。"
+        ],
+        "createdAt": 1791084635453,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "le3k22xca",
+        "text": "并守",
+        "tags": [],
+        "line": 60,
+        "startOffset": 3553,
+        "endOffset": 3559,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "共同作用于财垣，即夹、拱、守照、对照。"
+        ],
+        "createdAt": 1791166167523,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "s8dnklol8",
+        "text": "命主化双杀、枭、劫等星",
+        "tags": [],
+        "line": 62,
+        "startOffset": 3622,
+        "endOffset": 3637,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "命主化煞，属于**我主动化出杀伐**，只要有天官魁文财垣等吉星作为辅佐，等于手握杀伐之权，为贵格。古来常说 “杀无制则为祸，杀有辅则掌权”，这就是此句的内核。好比武将掌兵权，杀伐为本，有朝廷恩命加持，反成大用。"
+        ],
+        "createdAt": 1791167710925,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "cjifoq36z",
+        "text": "不宜命化官、魁、文、财等吉星",
+        "tags": [],
+        "line": 62,
+        "startOffset": 3656,
+        "endOffset": 3674,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "命主本身化出官、魁、文、财这类清贵之星，本是斯文、财禄、科甲格局，**清贵之气最怕凶曜贴身纠缠**。"
+        ],
+        "createdAt": 1791167741404,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "zakf9vay6",
+        "text": "贱曜所缠",
+        "tags": [],
+        "line": 62,
+        "startOffset": 3694,
+        "endOffset": 3702,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "清贵之星主文、守礼、俸禄；一旦被枭杀劫缠，就会被凶气污染。表象多为：有才名、有机会，但多波折、是非不断，好事多磨，功成多毁，内里小人牵累，难安稳享福。"
+        ],
+        "createdAt": 1791167773569,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "9qb1exyj5",
+        "text": "缧绁",
+        "tags": [],
+        "line": 73,
+        "startOffset": 4115,
+        "endOffset": 4121,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "亡缧绁（léi xiè），缧绁即绳索、牢狱。"
+        ],
+        "createdAt": 1791168329990,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "wg054tji9",
+        "text": "不宜孛星守命宫",
+        "tags": [],
+        "line": 75,
+        "startOffset": 4213,
+        "endOffset": 4224,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "孛星（月孛）：四余之一，古称彗孛，为余奴之星。性多诡变、机巧、情绪起伏大，古星书论女命，最忌孛星临命。"
+        ],
+        "createdAt": 1791168745741,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "6xfok3v5n",
+        "text": "防克夫害子",
+        "tags": [],
+        "line": 75,
+        "startOffset": 4230,
+        "endOffset": 4239,
+        "filePath": "星命集/星命入首要诀《星命说证》.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "孛性阴扰，会扰动夫宫、男女宫之气，导致婚姻、子息多波折，不是一定直接致死，多指夫妻不和、丈夫多病、子女难养。"
+        ],
+        "createdAt": 1791168816440,
+        "isNativeComment": false,
+        "type": "highlight"
+      }
+    ],
+    "六壬/课经/01元首课 乾.md": [
+      {
+        "id": "f3sn04yy8",
+        "text": "象天",
+        "tags": [],
+        "line": 0,
+        "startOffset": 15,
+        "endOffset": 21,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "天居上位，地居下位；天统地，君统臣。"
+        ],
+        "createdAt": 1794987409084,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "6rsxf5y6n",
+        "text": "六十四课之首，故名元首",
+        "tags": [],
+        "line": 0,
+        "startOffset": 57,
+        "endOffset": 72,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "六十四课中的首课，具有开端、统领、首领、第一等象意。"
+        ],
+        "createdAt": 1794988441502,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "h6v84noy2",
+        "text": "君占则有伊吕之臣",
+        "tags": [],
+        "line": 1,
+        "startOffset": 80,
+        "endOffset": 92,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "伊，指伊尹；吕，指吕尚，也就是姜太公。"
+        ],
+        "createdAt": 1794988656727,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "0u38l8s8y",
+        "text": "臣占必遇唐虞之君",
+        "tags": [],
+        "line": 1,
+        "startOffset": 97,
+        "endOffset": 109,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "唐虞，指尧舜时代。"
+        ],
+        "createdAt": 1794988765881,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "emtdjsmd1",
+        "text": "元亨利贞",
+        "tags": [],
+        "line": 2,
+        "startOffset": 153,
+        "endOffset": 161,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "- 元：始也，代表开始、创始、根本。"
+        ],
+        "createdAt": 1794989454529,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "ubvynhg2q",
+        "text": "首出庶物，万国咸宁",
+        "tags": [],
+        "line": 2,
+        "startOffset": 166,
+        "endOffset": 179,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "《周易·乾·彖》：“大哉乾元，万物资始，乃统天。云行雨施，品物流形。大明终始，六位时成。时乘六龙以御天。乾道变化，各正性命。保合大和，乃利贞。首出庶物，万国咸宁。”"
+        ],
+        "createdAt": 1794989685108,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "3w79spjfr",
+        "text": "统乾之体",
+        "tags": [],
+        "line": 2,
+        "startOffset": 184,
+        "endOffset": 192,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "乾为天，为君，为父，为首，为健，为刚，为统领。"
+        ],
+        "createdAt": 1794989915748,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "mveifuucv",
+        "text": "天地得位，品物咸新",
+        "tags": [],
+        "line": 3,
+        "startOffset": 211,
+        "endOffset": 224,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "天地各居其位，阴阳秩序正常。品物咸新，代表万物更新，旧事有新的发展。"
+        ],
+        "createdAt": 1794990152837,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "xbqjsfioo",
+        "text": "事用君子，忧喜俱真",
+        "tags": [],
+        "line": 3,
+        "startOffset": 229,
+        "endOffset": 242,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事用君子，是说事情适宜由正直、有能力、有德行的人主持。"
+        ],
+        "createdAt": 1794990255068,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "34p40a4uv",
+        "text": "用兵客胜，论讼先陈",
+        "tags": [],
+        "line": 4,
+        "startOffset": 269,
+        "endOffset": 282,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "动为阳，静为阴，因为古时候，客者为进攻方，干者为守城方。所以诉讼先陈述者胜。"
+        ],
+        "createdAt": 1794990314762,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "tpkppyhrg",
+        "text": "事从外来起",
+        "tags": [],
+        "line": 9,
+        "startOffset": 450,
+        "endOffset": 459,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "因为上为阳为外，下为阴为内，上克下自然事从外起。"
+        ],
+        "createdAt": 1794991051732,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "xpy5faz7j",
+        "text": "孕生男",
+        "tags": [],
+        "line": 9,
+        "startOffset": 482,
+        "endOffset": 489,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "上为阳。阳为男。元首课以阳居上，阳气主导。"
+        ],
+        "createdAt": 1794991117781,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "zjs4eciep",
+        "text": "贾人获利",
+        "tags": [],
+        "line": 9,
+        "startOffset": 501,
+        "endOffset": 509,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "从商业关系看，能够掌握主动权、控制交易节奏的一方，更容易取得利益。"
+        ],
+        "createdAt": 1794991333543,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "a1ofqmhoc",
+        "text": "得旨从天降，不误后学人",
+        "tags": [],
+        "line": 32,
+        "startOffset": 1704,
+        "endOffset": 1719,
+        "filePath": "六壬/课经/01元首课 乾.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "1. **定课体**"
+        ],
+        "createdAt": 1795068221616,
+        "isNativeComment": false,
+        "type": "highlight"
+      }
+    ],
+    "六壬/课经/02重审课 坤.md": [
+      {
+        "id": "58npyirdc",
+        "text": "象地，事逆",
+        "tags": [],
+        "line": 0,
+        "startOffset": 16,
+        "endOffset": 25,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "地本来处于天之下，承载万物，顺承天道。现在下方反而贼上，便有了逆序、犯上、越位的意思。"
+        ],
+        "createdAt": 1795507859754,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "2prn2nc83",
+        "text": "如臣诤君，不敢擅为，必再三详审定计而后入",
+        "tags": [],
+        "line": 0,
+        "startOffset": 35,
+        "endOffset": 59,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "臣处于下位，君处于上位。臣如果要向君进谏、提出异议，实际上就是以下犯上。"
+        ],
+        "createdAt": 1795507896177,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "nrm383bt7",
+        "text": "积善者庆，积不善者殃",
+        "tags": [],
+        "line": 1,
+        "startOffset": 70,
+        "endOffset": 84,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "重审课象地，地的德性是厚载、包容、承受。"
+        ],
+        "createdAt": 1795507904106,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "2ebpey0ki",
+        "text": "含章可贞",
+        "tags": [],
+        "line": 1,
+        "startOffset": 104,
+        "endOffset": 112,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "下方虽然有能力、有意见，也不应急于表现，更不能贸然犯上。应当内藏其才，审时度势。"
+        ],
+        "createdAt": 1795508237816,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "mofvs2f69",
+        "text": "顺天厚载",
+        "tags": [],
+        "line": 2,
+        "startOffset": 138,
+        "endOffset": 146,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "坤为地，地顺承天，厚载万物。"
+        ],
+        "createdAt": 1795508344323,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "s1hvd3dz8",
+        "text": "柔顺利贞",
+        "tags": [],
+        "line": 2,
+        "startOffset": 151,
+        "endOffset": 159,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "这里的柔顺不是软弱，而是知道自己所处的位置，懂得什么时候应当进，什么时候应当退。"
+        ],
+        "createdAt": 1795508362629,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "cs7ayniqm",
+        "text": "岂无忧惊",
+        "tags": [],
+        "line": 2,
+        "startOffset": 169,
+        "endOffset": 177,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "容易出现忧虑、惊扰、争执。事情容易有阻力、反复和不安。"
+        ],
+        "createdAt": 1795508397118,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "vykeojx3d",
+        "text": "事宜后起",
+        "tags": [],
+        "line": 2,
+        "startOffset": 192,
+        "endOffset": 200,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "重审阴犯阳，阴方越位发动，所以宜后。"
+        ],
+        "createdAt": 1795508525812,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "j6jofmhaw",
+        "text": "祸从内生",
+        "tags": [],
+        "line": 2,
+        "startOffset": 205,
+        "endOffset": 213,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "重审课是下方贼上，下面、内部的力量反过来侵害上面。"
+        ],
+        "createdAt": 1795508620589,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "3ywop96xk",
+        "text": "受孕女形",
+        "tags": [],
+        "line": 2,
+        "startOffset": 223,
+        "endOffset": 231,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "重审课的孕象，是阴胜阳时取女；不是凡重审课都必然生女。"
+        ],
+        "createdAt": 1795508650406,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "j1q178lc3",
+        "text": "先难后成",
+        "tags": [],
+        "line": 2,
+        "startOffset": 242,
+        "endOffset": 250,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "不是事情一定做不成，而是不能急于求成。"
+        ],
+        "createdAt": 1795508717296,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "3ekpq9vu4",
+        "text": "土加寅卯，其土死木旺",
+        "tags": [],
+        "line": 48,
+        "startOffset": 1466,
+        "endOffset": 1480,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "贼上之方有旺气支持，犯上之势能够形成实际作用。"
+        ],
+        "createdAt": 1795523037658,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "vibymfl7j",
+        "text": "生金不畏死火",
+        "tags": [],
+        "line": 50,
+        "startOffset": 1536,
+        "endOffset": 1546,
+        "filePath": "六壬/课经/02重审课 坤.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "金处于生旺之地，而火处于死地，那么金的力量强，火的力量弱。即使火在五行关系上能够克金，实际也未必能够制伏金。"
+        ],
+        "createdAt": 1795523113242,
+        "isNativeComment": false,
+        "type": "highlight"
+      }
+    ],
+    "六壬/课经/03知一课 比.md": [
+      {
+        "id": "9wmb3ykbe",
+        "text": "二爻皆动，事有两岐",
+        "tags": [],
+        "line": 1,
+        "startOffset": 52,
+        "endOffset": 65,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "两处贼克，意味着课中出现两个发动点，也就有两个事情发展的方向。"
+        ],
+        "createdAt": 1795765311146,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "mq6qx8evz",
+        "text": "事宜惟一",
+        "tags": [],
+        "line": 2,
+        "startOffset": 96,
+        "endOffset": 104,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事情有两端时，必须确定一个主要方向，不能摇摆不定。"
+        ],
+        "createdAt": 1795766160126,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "umju52fes",
+        "text": "占物占人，皆在近也",
+        "tags": [],
+        "line": 2,
+        "startOffset": 114,
+        "endOffset": 127,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "比是同我五行，同声相应，同气相求，两者最为亲近，所以占寻人、寻物，往往取距离较近、关系较亲近、容易接触的一方。"
+        ],
+        "createdAt": 1795766199424,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "5xix6wqye",
+        "text": "比者为喜，不比为忧",
+        "tags": [],
+        "line": 3,
+        "startOffset": 165,
+        "endOffset": 178,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "与日干阴阳相同者为比，取亲近、相合、相助之象；与日干阴阳不同者不比，容易取疏远、不合、意见相左之象。"
+        ],
+        "createdAt": 1795766264356,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "1z35j8j5g",
+        "text": "事向朋谋",
+        "tags": [],
+        "line": 3,
+        "startOffset": 205,
+        "endOffset": 213,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事情适合与亲近、可信的人共同商议，借助同类、同伴的力量解决问题。"
+        ],
+        "createdAt": 1795769284291,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "94o3kqlvr",
+        "text": "比之无首，凶",
+        "tags": [],
+        "line": 4,
+        "startOffset": 283,
+        "endOffset": 293,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "上六处于比卦之终，象征亲比关系没有明确的首领，众人无所统属，也无法形成稳定的亲附关系。"
+        ],
+        "createdAt": 1795769456472,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "ckpkjimk1",
+        "text": "自内， 贞吉",
+        "tags": [],
+        "line": 5,
+        "startOffset": 340,
+        "endOffset": 350,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "六二居内卦之中，得中得正。其象是从内部建立亲比关系，亲附正当、选择得宜，所以吉。"
+        ],
+        "createdAt": 1795769487255,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "yfig6w27b",
+        "text": "事起同类",
+        "tags": [],
+        "line": 9,
+        "startOffset": 450,
+        "endOffset": 458,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "知一课以与日干阴阳相同者为比，所以事情容易由同类之人、同辈、朋友、同事、亲近之人引起。"
+        ],
+        "createdAt": 1795769734552,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "pu2ekm4em",
+        "text": "恩中有害",
+        "tags": [],
+        "line": 11,
+        "startOffset": 536,
+        "endOffset": 544,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "比虽然有亲近、相助之象，却不代表亲近之人一定可靠。"
+        ],
+        "createdAt": 1795769764514,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "o681at8t0",
+        "text": "二上来临下，贼盗在逡巡",
+        "tags": [],
+        "line": 21,
+        "startOffset": 989,
+        "endOffset": 1004,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "- 上方克下方，有外部力量侵入内部的象。"
+        ],
+        "createdAt": 1795770525442,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "uxj57x14z",
+        "text": "失物邻人取",
+        "tags": [],
+        "line": 27,
+        "startOffset": 1155,
+        "endOffset": 1164,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "邻近之人拿取、暂存，或者失物落在邻近之处。"
+        ],
+        "createdAt": 1795771013738,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "vda92ub8r",
+        "text": "为事尚狐疑",
+        "tags": [],
+        "line": 28,
+        "startOffset": 1177,
+        "endOffset": 1186,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "课中两处贼克并见，代表事情存在两种方向、两种选择，容易出现犹豫、猜疑、反复权衡，难以迅速决定。"
+        ],
+        "createdAt": 1795771102070,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "bu0uk1j2g",
+        "text": "朋友谗佞",
+        "tags": [],
+        "line": 35,
+        "startOffset": 1289,
+        "endOffset": 1322,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1795771116857,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "603fnzk8o",
+        "text": "利客不利主",
+        "tags": [],
+        "line": 35,
+        "startOffset": 1328,
+        "endOffset": 1362,
+        "filePath": "六壬/课经/03知一课 比.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1795771278406,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      }
+    ],
+    "六壬/课经/04涉害课 坎.md": [
+      {
+        "id": "wl1p0q4g8",
+        "text": "疑急须改变",
+        "tags": [],
+        "line": 8,
+        "startOffset": 430,
+        "endOffset": 439,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事情出现变化征兆时，不宜固守旧法、拖延不决，而应当及时调整。"
+        ],
+        "createdAt": 1796036198460,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "vbncmi3w5",
+        "text": "少算胜而无算不胜",
+        "tags": [],
+        "line": 15,
+        "startOffset": 699,
+        "endOffset": 711,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事情发展到过程中，反恐聪明反被聪明误。"
+        ],
+        "createdAt": 1796036595045,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "5looybtnx",
+        "text": "两雄交争，经延岁月",
+        "tags": [],
+        "line": 20,
+        "startOffset": 858,
+        "endOffset": 871,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "说明可能持续很久"
+        ],
+        "createdAt": 1796036835064,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "dfny3sxyd",
+        "text": "人众牵连，灾耗不绝",
+        "tags": [],
+        "line": 20,
+        "startOffset": 876,
+        "endOffset": 889,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "说明事情可能牵涉多人、多方利益，导致消耗不断。"
+        ],
+        "createdAt": 1796036868368,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "s3yv5q6zo",
+        "text": "作事稽迟多忧疑",
+        "tags": [],
+        "line": 48,
+        "startOffset": 2375,
+        "endOffset": 2386,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "进展缓慢、中途受阻、反复权衡、心中疑虑、难以迅速得到结果"
+        ],
+        "createdAt": 1796117626414,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "c71ozdmkq",
+        "text": "占胎伤孕忌当时",
+        "tags": [],
+        "line": 49,
+        "startOffset": 2400,
+        "endOffset": 2411,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "涉害多重克害，故在胎孕占中取不利之象，尤其需要注意当下的胎孕安危。"
+        ],
+        "createdAt": 1796117759721,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "wh8padz5k",
+        "text": "失物定知家内窃",
+        "tags": [],
+        "line": 50,
+        "startOffset": 2417,
+        "endOffset": 2428,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "涉害取用有多重克害、内外牵连之象，在失物占中，取家内有人拿取、藏匿的象。不一定是外人入室盗窃，也可能是家中熟人拿取、移动或隐藏物品。"
+        ],
+        "createdAt": 1796117786029,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "3udrovvlv",
+        "text": "逃亡亲隐已非迟",
+        "tags": [],
+        "line": 50,
+        "startOffset": 2433,
+        "endOffset": 2444,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "逃亡之人可能藏匿于亲近之人处，或者受到亲属、熟人的庇护。而不是说逃亡者一定已经逃得很远。"
+        ],
+        "createdAt": 1796117821609,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "t5hvuu4hf",
+        "text": "舍轻就重，趋安避危之象，事宜见机而作",
+        "tags": [],
+        "line": 57,
+        "startOffset": 2613,
+        "endOffset": 2635,
+        "filePath": "六壬/课经/04涉害课 坎.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "涉害取用时，舍弃受克较浅的一方，选择受克较深的一方。"
+        ],
+        "createdAt": 1796118111743,
+        "isNativeComment": false,
+        "type": "highlight"
+      }
+    ],
+    "六壬/课经/05遥克课 睽.md": [
+      {
+        "id": "6qmonpohm",
+        "text": "忧在西南，而在西北有善，乾阳方也",
+        "tags": [],
+        "line": 1,
+        "startOffset": 90,
+        "endOffset": 135,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796286435554,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "ti6z3ktja",
+        "text": "缓而且轻，折蒿为矢，力弱难伤",
+        "tags": [],
+        "line": 2,
+        "startOffset": 163,
+        "endOffset": 181,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "蒿草本身柔弱，即便做成箭，也缺乏真正伤人的力量。因此，上神虽然遥克日干，但由于相隔"
+        ],
+        "createdAt": 1796281737347,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "gexs1wklm",
+        "text": "乃狐假虎威之课",
+        "tags": [],
+        "line": 3,
+        "startOffset": 211,
+        "endOffset": 222,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "- 表面看起来有外部威胁。"
+        ],
+        "createdAt": 1796285304385,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "fxlite3y9",
+        "text": "睽乖异也，小事吉",
+        "tags": [],
+        "line": 3,
+        "startOffset": 229,
+        "endOffset": 241,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "睽卦不是完全不能成事，而是大事容易因意见不合、彼此乖离而受阻，小事反而能够处理。"
+        ],
+        "createdAt": 1796285332885,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "899oq4saz",
+        "text": "始有凶势，愈久愈休",
+        "tags": [],
+        "line": 4,
+        "startOffset": 251,
+        "endOffset": 264,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "事情开始时有凶险的迹象，但随着时间推移，危害可能逐渐减轻。"
+        ],
+        "createdAt": 1796285438308,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "8eghy0t8k",
+        "text": "忧喜未实，文书虚谋",
+        "tags": [],
+        "line": 4,
+        "startOffset": 269,
+        "endOffset": 282,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "遥克是隔远作用，事情尚未真正接触，因此结果往往不够实在。容易出现虚惊、空欢喜、计划落空、文书反复等情况。"
+        ],
+        "createdAt": 1796285447888,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "fmm5gn0ik",
+        "text": "婚媾遇雨吉",
+        "tags": [],
+        "line": 6,
+        "startOffset": 436,
+        "endOffset": 445,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "起初以为是祸，后来发现未必是祸；起初以为对方是敌人，后来可能发现只是误会。"
+        ],
+        "createdAt": 1796285811559,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "c1lj1s1cf",
+        "text": "事远难就，纵成虚名虚利，不得实用。或日克两神，为箭中双鹿，事尤多心两意",
+        "tags": [],
+        "line": 9,
+        "startOffset": 526,
+        "endOffset": 590,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796285919558,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "4dia6xt84",
+        "text": "利主不利客，利后动",
+        "tags": [],
+        "line": 16,
+        "startOffset": 828,
+        "endOffset": 841,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "蒿矢是外部力量来克我，自己处于被动承受的位置，因此利于守方，不利于主动进攻的客方。"
+        ],
+        "createdAt": 1796286453889,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "rqxpg0j00",
+        "text": "利小不利大",
+        "tags": [],
+        "line": 16,
+        "startOffset": 846,
+        "endOffset": 855,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "蒿矢力量弱，适合处理小事，不适合承担规模大、风险高的事情。"
+        ],
+        "createdAt": 1796286497978,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "kkyf1v51z",
+        "text": "利客不利主，利先动",
+        "tags": [],
+        "line": 21,
+        "startOffset": 960,
+        "endOffset": 973,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "兵占利客，即利主动进攻的一方，不利守城的一方。因为弹射是主动向外施力，故取客方主动进攻之象。"
+        ],
+        "createdAt": 1796286654308,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "gnixso7m2",
+        "text": "盖蒿矢见金为有镞，弹射见土为有丸，主蓦然有灾",
+        "tags": [],
+        "line": 25,
+        "startOffset": 1090,
+        "endOffset": 1141,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796286805643,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "333tue1a2",
+        "text": "凶神祸到身",
+        "tags": [],
+        "line": 39,
+        "startOffset": 1572,
+        "endOffset": 1581,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 1,
+        "footnoteContents": [
+          "- 阴将：偏向暗中行动、隐蔽谋划、盗贼阴谋。"
+        ],
+        "createdAt": 1796302786415,
+        "isNativeComment": false,
+        "type": "highlight"
+      },
+      {
+        "id": "vmxks040b",
+        "text": "日上六害乘凶将发用，为外动，仇怨是他人也",
+        "tags": [],
+        "line": 45,
+        "startOffset": 1838,
+        "endOffset": 1887,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796303218023,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "adlt2wvkz",
+        "text": "辰上六害乘凶将发用，为内动，仇怨是己身也",
+        "tags": [],
+        "line": 46,
+        "startOffset": 1889,
+        "endOffset": 1938,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796303268900,
+        "isNativeComment": false,
+        "color": "#4bacc6",
+        "type": "html"
+      },
+      {
+        "id": "qwsgkbvoo",
+        "text": "蒿矢传金为有镞，弹射传土为有丸，事主蓦然有灾",
+        "tags": [],
+        "line": 67,
+        "startOffset": 2560,
+        "endOffset": 2586,
+        "filePath": "六壬/课经/05遥克课 睽.md",
+        "footnoteCount": 0,
+        "footnoteContents": [],
+        "createdAt": 1796304200970,
+        "isNativeComment": false,
+        "type": "highlight"
+      }
     ]
   },
   "collections": {},
   "groupingMode": "none",
-  "taskSecondaryGroupingMode": "none",
   "sortMode": "none",
   "tabSettings": {},
   "showFilenames": true,
@@ -1916,7 +3315,6 @@
   "detailsFontSize": 11,
   "commentFontSize": 11,
   "highlightFontWeight": 400,
-  "taskFontWeight": 400,
   "detectHtmlComments": false,
   "detectAdjacentNativeComments": true,
   "customPatterns": [],
@@ -1938,15 +3336,30 @@
   "showCurrentFolderTab": false,
   "showAllNotesTab": true,
   "showCollectionsTab": true,
-  "showTasksTab": false,
-  "showCompletedTasks": true,
-  "showTaskContext": true,
+  "showStatusBarCounts": true,
   "taskDateFormat": "YYYY-MM-DD",
-  "showCurrentNoteTasksSection": true,
-  "showOnlyCurrentNoteTasks": false,
+  "taskTimeFormat": "HH:mm",
   "hideTasksPluginMetadata": true,
+  "capitalizeTasks": false,
+  "quickAddPreview": true,
+  "pinnedNotes": [],
+  "noteIcons": {},
+  "taskReminders": true,
+  "taskReminderLead": 0,
+  "calendar": null,
+  "calendarTimedOnly": false,
+  "calendarEventMinutes": 30,
+  "calendarClearOnDelete": true,
+  "showCalendarIds": false,
   "collapsedGroups": [],
   "displayModes": [],
   "currentDisplayModeId": null,
-  "maxAutomaticBackups": 20
+  "maxAutomaticBackups": 20,
+  "taskSecondaryGroupingMode": "none",
+  "taskFontWeight": 400,
+  "showTasksTab": false,
+  "showCompletedTasks": true,
+  "showTaskContext": true,
+  "showCurrentNoteTasksSection": true,
+  "showOnlyCurrentNoteTasks": false
 }

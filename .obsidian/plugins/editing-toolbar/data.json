@@ -1,5 +1,5 @@
 {
-  "lastVersion": "4.1.1",
+  "lastVersion": "4.1.14",
   "aestheticStyle": "default",
   "positionStyle": "top",
   "menuCommands": [
@@ -12,11 +12,6 @@
       "id": "editing-toolbar:editor-redo",
       "name": "Redo Edit",
       "icon": "redo-glyph"
-    },
-    {
-      "id": "editing-toolbar:toggle-format-brush",
-      "name": "Format Brush",
-      "icon": "paintbrush"
     },
     {
       "id": "editing-toolbar:format-eraser",
@@ -66,14 +61,14 @@
       "icon": "bold-glyph"
     },
     {
-      "id": "editing-toolbar:toggle-italics",
-      "name": "Italic",
-      "icon": "italic-glyph"
+      "id": "editing-toolbar:subscript",
+      "name": "Subscript",
+      "icon": "subscript-glyph"
     },
     {
-      "id": "editing-toolbar:toggle-strikethrough",
-      "name": "Strikethrough",
-      "icon": "strikethrough-glyph"
+      "id": "editing-toolbar:toggle-highlight",
+      "name": "Highlight",
+      "icon": "highlight-glyph"
     },
     {
       "id": "editing-toolbar:underline",
@@ -81,9 +76,14 @@
       "icon": "underline-glyph"
     },
     {
-      "id": "editing-toolbar:toggle-highlight",
-      "name": "Highlight",
-      "icon": "highlight-glyph"
+      "id": "editing-toolbar:toggle-strikethrough",
+      "name": "Strikethrough",
+      "icon": "strikethrough-glyph"
+    },
+    {
+      "id": "editing-toolbar:toggle-format-brush",
+      "name": "Format Brush",
+      "icon": "paintbrush"
     },
     {
       "id": "SubmenuCommands-text-tools",
@@ -226,14 +226,14 @@
       "icon": "lucide-table"
     },
     {
-      "id": "editing-toolbar:subscript",
-      "name": "Subscript",
-      "icon": "subscript-glyph"
-    },
-    {
       "id": "editing-toolbar:superscript",
       "name": "Superscript",
       "icon": "superscript-glyph"
+    },
+    {
+      "id": "editing-toolbar:toggle-italics",
+      "name": "Italic",
+      "icon": "italic-glyph"
     },
     {
       "id": "SubmenuCommands-luc8efull",

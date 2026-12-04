@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 3,
+  "activeSetId": "mwlt8m191me",
+  "sets": [
+    {
+      "id": "mwlt8m191me",
+      "name": "我的样式",
+      "cssClass": "ds-mwlt8m191me",
+      "elements": {
+        "global": {
+          "separate": false,
+          "light": {
+            "letterSpacing": 0.02,
+            "lineHeightPt": 21.6
+          },
+          "dark": {}
+        },
+        "title": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700"
+          },
+          "dark": {}
+        },
+        "h1": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700",
+            "spaceBefore": 1,
+            "spaceAfter": 0.5
+          },
+          "dark": {}
+        },
+        "h2": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700",
+            "spaceBefore": 1,
+            "spaceAfter": 0.5
+          },
+          "dark": {}
+        },
+        "h3": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700",
+            "spaceBefore": 0.5,
+            "spaceAfter": 0.25
+          },
+          "dark": {}
+        },
+        "h4": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700"
+          },
+          "dark": {}
+        },
+        "h5": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700"
+          },
+          "dark": {}
+        },
+        "h6": {
+          "separate": false,
+          "light": {
+            "fontFamilyCJK": "思源宋体",
+            "fontWeight": "700"
+          },
+          "dark": {}
+        },
+        "p": {
+          "separate": false,
+          "light": {
+            "textAlign": "left",
+            "spaceBefore": 0.25,
+            "spaceAfter": 0.25,
+            "fontWeight": "700",
+            "fontSize": 10.5,
+            "firstLineIndent": 2,
+            "lineHeightPt": 15.8
+          },
+          "dark": {}
+        },
+        "list": {
+          "separate": false,
+          "light": {},
+          "dark": {}
+        },
+        "blockquote": {
+          "separate": false,
+          "light": {
+            "color": "var(--text-muted)"
+          },
+          "dark": {}
+        },
+        "table": {
+          "separate": false,
+          "light": {},
+          "dark": {}
+        },
+        "callout": {
+          "separate": false,
+          "light": {},
+          "dark": {}
+        },
+        "code": {
+          "separate": false,
+          "light": {},
+          "dark": {}
+        },
+        "inline": {
+          "separate": false,
+          "light": {},
+          "dark": {}
+        }
+      },
+      "options": {
+        "cjkPunctuation": true,
+        "h1InlineTitle": false,
+        "contentWidth": 36,
+        "numbering": {
+          "style": "none",
+          "startLevel": 2
+        }
+      }
+    }
+  ],
+  "reducePriority": false,
+  "onboarded": true,
+  "firstChangeTipShown": true,
+  "fontFaces": {
+    "霞鹜文楷": {
+      "regular": [
+        "LXGW WenKai",
+        "LXGWWenKai-Regular"
+      ],
+      "bold": []
+    },
+    "思源宋体": {
+      "regular": [
+        "Noto Serif SC",
+        "Noto-Serif-SC",
+        "Noto Serif SC Light",
+        "Noto-Serif-SC-Light"
+      ],
+      "bold": [
+        "Noto Serif SC Bold",
+        "Noto-Serif-SC-Bold",
+        "Noto Serif SC SemiBold",
+        "Noto-Serif-SC-SemiBold"
+      ]
+    },
+    "Microsoft JhengHei": {
+      "regular": [
+        "Microsoft JhengHei",
+        "MicrosoftJhengHeiRegular",
+        "Microsoft JhengHei Light",
+        "MicrosoftJhengHeiLight"
+      ],
+      "bold": [
+        "Microsoft JhengHei Negreta",
+        "MicrosoftJhengHeiBold"
+      ]
+    },
+    "LXGW WenKai": {
+      "regular": [
+        "LXGW WenKai",
+        "LXGWWenKai-Regular"
+      ],
+      "bold": []
+    },
+    "宋体": {
+      "regular": [
+        "宋体",
+        "SimSun"
+      ],
+      "bold": []
+    },
+    "Times New Roman": {
+      "regular": [
+        "Times New Roman",
+        "TimesNewRomanPSMT"
+      ],
+      "bold": [
+        "Times New Roman Negreta",
+        "TimesNewRomanPS-BoldMT"
+      ]
+    },
+    "黑体": {
+      "regular": [
+        "黑体",
+        "SimHei"
+      ],
+      "bold": []
+    },
+    "楷体": {
+      "regular": [
+        "楷体",
+        "KaiTi"
+      ],
+      "bold": []
+    },
+    "仿宋_GB2312": {
+      "regular": [
+        "仿宋",
+        "FangSong"
+      ],
+      "bold": []
+    },
+    "楷体_GB2312": {
+      "regular": [
+        "楷体",
+        "KaiTi"
+      ],
+      "bold": []
+    }
+  },
+  "recentFonts": [
+    "Microsoft JhengHei",
+    "LXGW WenKai"
+  ]
+}

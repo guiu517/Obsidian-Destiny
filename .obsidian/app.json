@@ -4,5 +4,6 @@
   "showIndentGuide": true,
   "propertiesInDocument": "hidden",
   "showLineNumber": false,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
 }
